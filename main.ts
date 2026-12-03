@@ -2,13 +2,14 @@
 // The grader runs this file; it writes the entry line to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Winner after pairwise elimination of 12 drafts: absurd precision (47 charges)
-// for the laugh, an open accusation for the stakes, and a deadpan epitaph as
-// the turn — one wounded voice, neglect unmistakable in "since my last drink".
+// R2 winner after pairwise gate vs R1: peace-lily professional fainter for
+// the voice, explicit dry days for the neglect, bigger-pot betrayal into a
+// coffin punchline for the doom and the laugh — one theatrical grievance.
 const line =
-  "You charged your phone 47 times since my last drink. Put 'forgotten in a sunny window' on my pot.";
+  "I'm a peace lily: I faint for attention. 21 dry days, you bought a bigger pot — a coffin with drainage holes.";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(`${outDir}/entry.txt`, line, "utf8");
 console.log(line);
 console.log(`chars: ${[...line].length}`);
